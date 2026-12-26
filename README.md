@@ -21,4 +21,4 @@ I'm a first-year Computer Science & Engineering (AI/ML) undergraduate at GL Baja
 
 ### 🌐 Connect With Me
 * **LinkedIn:** [linkedin.com/in/kartik-sai](https://linkedin.com/in/kartik-sai)
-* **GitHub:** [github.com/kartik-sai](https://github.com/kartik-sai)
+* **GitHub:** [github.com/kartik-sai](https://github.com/kartiksai)
